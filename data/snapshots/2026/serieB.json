@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T22:49:10.551Z",
+  "generatedAt": "2026-12-08T21:20:14.602Z",
   "source": "Sleeper API",
   "year": 2026,
   "seriesKey": "serieB",
@@ -28,18 +28,18 @@
           "owner_id": "449036084039380992",
           "co_owners": [],
           "metadata": {
-            "record": "LWWLLWLLLWWL",
-            "streak": "1L"
+            "record": "LWWLLWLLLWWLL",
+            "streak": "2L"
           },
           "settings": {
             "division": null,
             "wins": 5,
-            "losses": 7,
+            "losses": 8,
             "ties": 0,
-            "fpts": 1139,
-            "fpts_decimal": 42,
-            "fpts_against": 1232,
-            "fpts_against_decimal": 34
+            "fpts": 1187,
+            "fpts_decimal": 34,
+            "fpts_against": 1311,
+            "fpts_against_decimal": 32
           }
         },
         {
@@ -47,18 +47,18 @@
           "owner_id": "449023164270243840",
           "co_owners": [],
           "metadata": {
-            "record": "WLLLLWLLLLLW",
-            "streak": "1W"
+            "record": "WLLLLWLLLLLWL",
+            "streak": "1L"
           },
           "settings": {
             "division": null,
             "wins": 3,
-            "losses": 9,
+            "losses": 10,
             "ties": 0,
-            "fpts": 990,
-            "fpts_decimal": 14,
-            "fpts_against": 1207,
-            "fpts_against_decimal": 44
+            "fpts": 1081,
+            "fpts_decimal": 76,
+            "fpts_against": 1332,
+            "fpts_against_decimal": 58
           }
         },
         {
@@ -66,18 +66,18 @@
           "owner_id": "1387889496728547328",
           "co_owners": [],
           "metadata": {
-            "record": "WLLWWWWWWLWL",
-            "streak": "1L"
+            "record": "WLLWWWWWWLWLW",
+            "streak": "1W"
           },
           "settings": {
             "division": null,
-            "wins": 8,
+            "wins": 9,
             "losses": 4,
             "ties": 0,
-            "fpts": 1166,
-            "fpts_decimal": 58,
-            "fpts_against": 1109,
-            "fpts_against_decimal": 50
+            "fpts": 1245,
+            "fpts_decimal": 56,
+            "fpts_against": 1157,
+            "fpts_against_decimal": 42
           }
         },
         {
@@ -85,18 +85,18 @@
           "owner_id": "603655066318069760",
           "co_owners": [],
           "metadata": {
-            "record": "LLWWWLLWWLLW",
-            "streak": "1W"
+            "record": "LLWWWLLWWLLWL",
+            "streak": "1L"
           },
           "settings": {
             "division": null,
             "wins": 6,
-            "losses": 6,
+            "losses": 7,
             "ties": 0,
-            "fpts": 1130,
-            "fpts_decimal": 14,
-            "fpts_against": 1173,
-            "fpts_against_decimal": 64
+            "fpts": 1215,
+            "fpts_decimal": 26,
+            "fpts_against": 1282,
+            "fpts_against_decimal": 90
           }
         },
         {
@@ -104,18 +104,18 @@
           "owner_id": "714183253740851200",
           "co_owners": [],
           "metadata": {
-            "record": "LLLWLWWLLWLL",
-            "streak": "2L"
+            "record": "LLLWLWWLLWLLL",
+            "streak": "3L"
           },
           "settings": {
             "division": null,
             "wins": 4,
-            "losses": 8,
+            "losses": 9,
             "ties": 0,
-            "fpts": 1291,
-            "fpts_decimal": 30,
-            "fpts_against": 1359,
-            "fpts_against_decimal": 50
+            "fpts": 1347,
+            "fpts_decimal": 42,
+            "fpts_against": 1469,
+            "fpts_against_decimal": 58
           }
         },
         {
@@ -123,18 +123,18 @@
           "owner_id": "867416391458897920",
           "co_owners": [],
           "metadata": {
-            "record": "WWWLWWWWWWWW",
-            "streak": "8W"
+            "record": "WWWLWWWWWWWWW",
+            "streak": "9W"
           },
           "settings": {
             "division": null,
-            "wins": 11,
+            "wins": 12,
             "losses": 1,
             "ties": 0,
-            "fpts": 1474,
-            "fpts_decimal": 12,
-            "fpts_against": 1169,
-            "fpts_against_decimal": 38
+            "fpts": 1547,
+            "fpts_decimal": 62,
+            "fpts_against": 1242,
+            "fpts_against_decimal": 74
           }
         },
         {
@@ -142,18 +142,18 @@
           "owner_id": "459814872146767872",
           "co_owners": [],
           "metadata": {
-            "record": "WWLLLLLLLLLL",
-            "streak": "10L"
+            "record": "WWLLLLLLLLLLL",
+            "streak": "11L"
           },
           "settings": {
             "division": null,
             "wins": 2,
-            "losses": 10,
+            "losses": 11,
             "ties": 0,
-            "fpts": 1127,
-            "fpts_decimal": 82,
-            "fpts_against": 1350,
-            "fpts_against_decimal": 40
+            "fpts": 1195,
+            "fpts_decimal": 8,
+            "fpts_against": 1480,
+            "fpts_against_decimal": 96
           }
         },
         {
@@ -161,18 +161,18 @@
           "owner_id": "847142056257228800",
           "co_owners": [],
           "metadata": {
-            "record": "LWWWWWWLWWWW",
-            "streak": "4W"
+            "record": "LWWWWWWLWWWWW",
+            "streak": "5W"
           },
           "settings": {
             "division": null,
-            "wins": 10,
+            "wins": 11,
             "losses": 2,
             "ties": 0,
-            "fpts": 1465,
-            "fpts_decimal": 66,
-            "fpts_against": 1027,
-            "fpts_against_decimal": 36
+            "fpts": 1590,
+            "fpts_decimal": 80,
+            "fpts_against": 1118,
+            "fpts_against_decimal": 98
           }
         },
         {
@@ -180,18 +180,18 @@
           "owner_id": "455196161398009856",
           "co_owners": [],
           "metadata": {
-            "record": "WWWWLLWWLWLW",
-            "streak": "1W"
+            "record": "WWWWLLWWLWLWW",
+            "streak": "2W"
           },
           "settings": {
             "division": null,
-            "wins": 8,
+            "wins": 9,
             "losses": 4,
             "ties": 0,
-            "fpts": 1223,
-            "fpts_decimal": 10,
-            "fpts_against": 1191,
-            "fpts_against_decimal": 14
+            "fpts": 1332,
+            "fpts_decimal": 36,
+            "fpts_against": 1276,
+            "fpts_against_decimal": 26
           }
         },
         {
@@ -199,18 +199,18 @@
           "owner_id": "460430879521501184",
           "co_owners": [],
           "metadata": {
-            "record": "WLWLWLLWWWWW",
-            "streak": "5W"
+            "record": "WLWLWLLWWWWWL",
+            "streak": "1L"
           },
           "settings": {
             "division": null,
             "wins": 8,
-            "losses": 4,
+            "losses": 5,
             "ties": 0,
-            "fpts": 1269,
-            "fpts_decimal": 12,
-            "fpts_against": 1255,
-            "fpts_against_decimal": 48
+            "fpts": 1342,
+            "fpts_decimal": 48,
+            "fpts_against": 1328,
+            "fpts_against_decimal": 98
           }
         },
         {
@@ -219,18 +219,18 @@
           "co_owners": [],
           "metadata": {
             "allow_pn_scoring": "off",
-            "record": "LWLWLLWWWLLL",
-            "streak": "3L"
+            "record": "LWLWLLWWWLLLW",
+            "streak": "1W"
           },
           "settings": {
             "division": null,
-            "wins": 5,
+            "wins": 6,
             "losses": 7,
             "ties": 0,
-            "fpts": 1192,
-            "fpts_decimal": 4,
-            "fpts_against": 1275,
-            "fpts_against_decimal": 16
+            "fpts": 1302,
+            "fpts_decimal": 12,
+            "fpts_against": 1331,
+            "fpts_against_decimal": 28
           }
         },
         {
@@ -238,18 +238,18 @@
           "owner_id": "593833332224086016",
           "co_owners": [],
           "metadata": {
-            "record": "LLLLWLLLLLWL",
-            "streak": "1L"
+            "record": "LLLLWLLLLLWLW",
+            "streak": "1W"
           },
           "settings": {
             "division": null,
-            "wins": 2,
+            "wins": 3,
             "losses": 10,
             "ties": 0,
-            "fpts": 1077,
-            "fpts_decimal": 94,
-            "fpts_against": 1196,
-            "fpts_against_decimal": 4
+            "fpts": 1208,
+            "fpts_decimal": 50,
+            "fpts_against": 1263,
+            "fpts_against_decimal": 30
           }
         }
       ],
@@ -425,16 +425,16 @@
           "r": 1,
           "l": null,
           "w": null,
-          "t1": 9,
-          "t2": 3
+          "t1": 3,
+          "t2": 10
         },
         {
           "m": 2,
           "r": 1,
           "l": null,
           "w": null,
-          "t1": 4,
-          "t2": 10
+          "t1": 11,
+          "t2": 9
         },
         {
           "m": 3,
@@ -459,8 +459,8 @@
           }
         },
         {
-          "p": 5,
           "m": 5,
+          "p": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -474,8 +474,8 @@
           }
         },
         {
-          "p": 1,
           "m": 6,
+          "p": 1,
           "r": 3,
           "l": null,
           "w": null,
@@ -489,8 +489,8 @@
           }
         },
         {
-          "p": 3,
           "m": 7,
+          "p": 3,
           "r": 3,
           "l": null,
           "w": null,
@@ -510,15 +510,15 @@
           "r": 1,
           "l": null,
           "w": null,
-          "t1": 2,
-          "t2": 7
+          "t1": 12,
+          "t2": 2
         },
         {
           "m": 2,
           "r": 1,
           "l": null,
           "w": null,
-          "t1": 12,
+          "t1": 7,
           "t2": 5
         },
         {
@@ -526,7 +526,7 @@
           "r": 2,
           "l": null,
           "w": null,
-          "t1": 11,
+          "t1": 4,
           "t2": null,
           "t2_from": {
             "w": 1
@@ -836,31 +836,31 @@
         },
         {
           "rank": 3,
-          "rosterId": 10,
+          "rosterId": 9,
           "points": 10,
           "source": "regular-season-fallback"
         },
         {
           "rank": 4,
-          "rosterId": 9,
+          "rosterId": 3,
           "points": 9,
           "source": "regular-season-fallback"
         },
         {
           "rank": 5,
-          "rosterId": 3,
+          "rosterId": 10,
           "points": 8,
           "source": "regular-season-fallback"
         },
         {
           "rank": 6,
-          "rosterId": 4,
+          "rosterId": 11,
           "points": 7,
           "source": "regular-season-fallback"
         },
         {
           "rank": 7,
-          "rosterId": 11,
+          "rosterId": 4,
           "points": 6,
           "source": "regular-season-fallback"
         },
@@ -878,19 +878,19 @@
         },
         {
           "rank": 10,
-          "rosterId": 2,
+          "rosterId": 12,
           "points": 3,
           "source": "regular-season-fallback"
         },
         {
           "rank": 11,
-          "rosterId": 7,
+          "rosterId": 2,
           "points": 2,
           "source": "regular-season-fallback"
         },
         {
           "rank": 12,
-          "rosterId": 12,
+          "rosterId": 7,
           "points": 1,
           "source": "regular-season-fallback"
         }
@@ -926,18 +926,18 @@
           "owner_id": "460430879521501184",
           "co_owners": [],
           "metadata": {
-            "record": "WWLLLWWLLLWW",
-            "streak": "2W"
+            "record": "WWLLLWWLLLWWW",
+            "streak": "3W"
           },
           "settings": {
             "division": null,
-            "wins": 6,
+            "wins": 7,
             "losses": 6,
             "ties": 0,
-            "fpts": 1169,
-            "fpts_decimal": 96,
-            "fpts_against": 1208,
-            "fpts_against_decimal": 52
+            "fpts": 1262,
+            "fpts_decimal": 44,
+            "fpts_against": 1297,
+            "fpts_against_decimal": 74
           }
         },
         {
@@ -947,18 +947,18 @@
           "metadata": {
             "allow_pn_news": "off",
             "allow_pn_scoring": "on",
-            "record": "LWWLWWWLLWWW",
-            "streak": "3W"
+            "record": "LWWLWWWLLWWWW",
+            "streak": "4W"
           },
           "settings": {
             "division": null,
-            "wins": 8,
+            "wins": 9,
             "losses": 4,
             "ties": 0,
-            "fpts": 1389,
-            "fpts_decimal": 40,
-            "fpts_against": 1140,
-            "fpts_against_decimal": 84
+            "fpts": 1483,
+            "fpts_decimal": 0,
+            "fpts_against": 1231,
+            "fpts_against_decimal": 46
           }
         },
         {
@@ -969,19 +969,19 @@
             "allow_pn_inactive_starters": "off",
             "allow_pn_player_injury_status": "off",
             "allow_pn_scoring": "off",
-            "record": "LLLWWWLWWLLL",
+            "record": "LLLWWWLWWLLLL",
             "restrict_pn_scoring_starters_only": "on",
-            "streak": "3L"
+            "streak": "4L"
           },
           "settings": {
             "division": null,
             "wins": 5,
-            "losses": 7,
+            "losses": 8,
             "ties": 0,
-            "fpts": 1239,
-            "fpts_decimal": 88,
-            "fpts_against": 1326,
-            "fpts_against_decimal": 34
+            "fpts": 1329,
+            "fpts_decimal": 10,
+            "fpts_against": 1418,
+            "fpts_against_decimal": 82
           }
         },
         {
@@ -989,18 +989,18 @@
           "owner_id": "1387889496728547328",
           "co_owners": [],
           "metadata": {
-            "record": "LWLWLLLWLLWW",
-            "streak": "2W"
+            "record": "LWLWLLLWLLWWL",
+            "streak": "1L"
           },
           "settings": {
             "division": null,
             "wins": 5,
-            "losses": 7,
+            "losses": 8,
             "ties": 0,
-            "fpts": 1178,
-            "fpts_decimal": 14,
-            "fpts_against": 1257,
-            "fpts_against_decimal": 34
+            "fpts": 1253,
+            "fpts_decimal": 68,
+            "fpts_against": 1379,
+            "fpts_against_decimal": 82
           }
         },
         {
@@ -1008,18 +1008,18 @@
           "owner_id": "603655066318069760",
           "co_owners": [],
           "metadata": {
-            "record": "WLLLLLLLLWWL",
-            "streak": "1L"
+            "record": "WLLLLLLLLWWLW",
+            "streak": "1W"
           },
           "settings": {
             "division": null,
-            "wins": 3,
+            "wins": 4,
             "losses": 9,
             "ties": 0,
-            "fpts": 1046,
+            "fpts": 1161,
             "fpts_decimal": 12,
-            "fpts_against": 1318,
-            "fpts_against_decimal": 78
+            "fpts_against": 1391,
+            "fpts_against_decimal": 2
           }
         },
         {
@@ -1027,18 +1027,18 @@
           "owner_id": "593833332224086016",
           "co_owners": [],
           "metadata": {
-            "record": "WLLWLLWWWLLL",
-            "streak": "3L"
+            "record": "WLLWLLWWWLLLL",
+            "streak": "4L"
           },
           "settings": {
             "division": null,
             "wins": 5,
-            "losses": 7,
+            "losses": 8,
             "ties": 0,
-            "fpts": 1249,
-            "fpts_decimal": 32,
-            "fpts_against": 1265,
-            "fpts_against_decimal": 78
+            "fpts": 1318,
+            "fpts_decimal": 64,
+            "fpts_against": 1397,
+            "fpts_against_decimal": 34
           }
         },
         {
@@ -1046,18 +1046,18 @@
           "owner_id": "867416391458897920",
           "co_owners": [],
           "metadata": {
-            "record": "WWWWWWWWWLLW",
-            "streak": "1W"
+            "record": "WWWWWWWWWLLWW",
+            "streak": "2W"
           },
           "settings": {
             "division": null,
-            "wins": 10,
+            "wins": 11,
             "losses": 2,
             "ties": 0,
-            "fpts": 1511,
-            "fpts_decimal": 44,
-            "fpts_against": 1236,
-            "fpts_against_decimal": 76
+            "fpts": 1643,
+            "fpts_decimal": 0,
+            "fpts_against": 1306,
+            "fpts_against_decimal": 8
           }
         },
         {
@@ -1066,17 +1066,17 @@
           "co_owners": [],
           "metadata": {
             "allow_pn_scoring": "off",
-            "record": "LWWLLLWLLWLL",
-            "streak": "2L"
+            "record": "LWWLLLWLLWLLL",
+            "streak": "3L"
           },
           "settings": {
             "division": null,
             "wins": 4,
-            "losses": 8,
+            "losses": 9,
             "ties": 0,
-            "fpts": 1160,
-            "fpts_decimal": 96,
-            "fpts_against": 1283,
+            "fpts": 1233,
+            "fpts_decimal": 20,
+            "fpts_against": 1398,
             "fpts_against_decimal": 78
           }
         },
@@ -1085,18 +1085,18 @@
           "owner_id": "860271647331045376",
           "co_owners": [],
           "metadata": {
-            "record": "LLLWLLLLWWWL",
-            "streak": "1L"
+            "record": "LLLWLLLLWWWLL",
+            "streak": "2L"
           },
           "settings": {
             "division": null,
             "wins": 4,
-            "losses": 8,
+            "losses": 9,
             "ties": 0,
-            "fpts": 1212,
-            "fpts_decimal": 72,
-            "fpts_against": 1398,
-            "fpts_against_decimal": 42
+            "fpts": 1303,
+            "fpts_decimal": 34,
+            "fpts_against": 1492,
+            "fpts_against_decimal": 2
           }
         },
         {
@@ -1104,18 +1104,18 @@
           "owner_id": "459814872146767872",
           "co_owners": [],
           "metadata": {
-            "record": "LLWLWLLWWWWL",
-            "streak": "1L"
+            "record": "LLWLWLLWWWWLW",
+            "streak": "1W"
           },
           "settings": {
             "division": null,
-            "wins": 6,
+            "wins": 7,
             "losses": 6,
             "ties": 0,
-            "fpts": 1145,
-            "fpts_decimal": 50,
-            "fpts_against": 1130,
-            "fpts_against_decimal": 16
+            "fpts": 1225,
+            "fpts_decimal": 10,
+            "fpts_against": 1201,
+            "fpts_against_decimal": 22
           }
         },
         {
@@ -1123,18 +1123,18 @@
           "owner_id": "847142056257228800",
           "co_owners": [],
           "metadata": {
-            "record": "WWWWWWWWLWLW",
-            "streak": "1W"
+            "record": "WWWWWWWWLWLWL",
+            "streak": "1L"
           },
           "settings": {
             "division": null,
             "wins": 10,
-            "losses": 2,
+            "losses": 3,
             "ties": 0,
-            "fpts": 1447,
-            "fpts_decimal": 58,
-            "fpts_against": 1151,
-            "fpts_against_decimal": 50
+            "fpts": 1518,
+            "fpts_decimal": 64,
+            "fpts_against": 1231,
+            "fpts_against_decimal": 10
           }
         },
         {
@@ -1142,18 +1142,18 @@
           "owner_id": "455196161398009856",
           "co_owners": [],
           "metadata": {
-            "record": "WLWLWWLLWLLW",
-            "streak": "1W"
+            "record": "WLWLWWLLWLLWW",
+            "streak": "2W"
           },
           "settings": {
             "division": null,
-            "wins": 6,
+            "wins": 7,
             "losses": 6,
             "ties": 0,
-            "fpts": 1112,
-            "fpts_decimal": 12,
-            "fpts_against": 1144,
-            "fpts_against_decimal": 92
+            "fpts": 1234,
+            "fpts_decimal": 60,
+            "fpts_against": 1220,
+            "fpts_against_decimal": 46
           }
         }
       ],
@@ -1329,14 +1329,14 @@
           "l": null,
           "w": null,
           "t1": 1,
-          "t2": 10
+          "t2": 12
         },
         {
           "m": 2,
           "r": 1,
           "l": null,
           "w": null,
-          "t1": 12,
+          "t1": 10,
           "t2": 2
         },
         {
@@ -1429,7 +1429,7 @@
           "r": 2,
           "l": null,
           "w": null,
-          "t1": 6,
+          "t1": 3,
           "t2": null,
           "t2_from": {
             "w": 1
@@ -1440,15 +1440,15 @@
           "r": 2,
           "l": null,
           "w": null,
-          "t1": 3,
+          "t1": 6,
           "t2": null,
           "t2_from": {
             "w": 2
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1462,8 +1462,8 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
@@ -1477,8 +1477,8 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
@@ -1751,25 +1751,25 @@
         },
         {
           "rank": 5,
-          "rosterId": 10,
+          "rosterId": 12,
           "points": 8,
           "source": "regular-season-fallback"
         },
         {
           "rank": 6,
-          "rosterId": 12,
+          "rosterId": 10,
           "points": 7,
           "source": "regular-season-fallback"
         },
         {
           "rank": 7,
-          "rosterId": 6,
+          "rosterId": 3,
           "points": 6,
           "source": "regular-season-fallback"
         },
         {
           "rank": 8,
-          "rosterId": 3,
+          "rosterId": 6,
           "points": 5,
           "source": "regular-season-fallback"
         },
