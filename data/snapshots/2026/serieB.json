@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:17:35.028Z",
+  "generatedAt": "2026-12-16T19:25:59.662Z",
   "source": "Sleeper API",
   "year": 2026,
   "seriesKey": "serieB",
@@ -13,7 +13,7 @@
         "league_id": "1387868281100058624",
         "name": "AMBO B1",
         "season": "2026",
-        "status": "in_season",
+        "status": "post_season",
         "previous_league_id": "1253459941541281792",
         "metadata": {},
         "settings": {
@@ -600,25 +600,25 @@
           "15": [
             {
               "roster_id": 1,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 2,
-              "matchup_id": 6,
-              "points": 0,
-              "custom_points": null
-            },
-            {
-              "roster_id": 3,
               "matchup_id": 4,
               "points": 0,
               "custom_points": null
             },
             {
+              "roster_id": 3,
+              "matchup_id": 1,
+              "points": 0,
+              "custom_points": null
+            },
+            {
               "roster_id": 4,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
@@ -630,19 +630,19 @@
             },
             {
               "roster_id": 6,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 7,
-              "matchup_id": 2,
+              "matchup_id": 4,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 8,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
@@ -660,13 +660,13 @@
             },
             {
               "roster_id": 11,
-              "matchup_id": 1,
+              "matchup_id": 2,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": 4,
+              "matchup_id": 5,
               "points": 0,
               "custom_points": null
             }
@@ -674,73 +674,73 @@
           "16": [
             {
               "roster_id": 1,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 2,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 3,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 4,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 5,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 6,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 7,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 8,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 9,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 10,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 11,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             }
@@ -748,73 +748,73 @@
           "17": [
             {
               "roster_id": 1,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 2,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 3,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 4,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 5,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 6,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 7,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 8,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 9,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 10,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 11,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             }
@@ -911,7 +911,7 @@
         "league_id": "1387867813657481216",
         "name": "AMBO B2",
         "season": "2026",
-        "status": "in_season",
+        "status": "post_season",
         "previous_league_id": "1253460428399321088",
         "metadata": {},
         "settings": {
@@ -1362,8 +1362,8 @@
           }
         },
         {
-          "p": 5,
           "m": 5,
+          "p": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1377,8 +1377,8 @@
           }
         },
         {
-          "p": 1,
           "m": 6,
+          "p": 1,
           "r": 3,
           "l": null,
           "w": null,
@@ -1392,8 +1392,8 @@
           }
         },
         {
-          "p": 3,
           "m": 7,
+          "p": 3,
           "r": 3,
           "l": null,
           "w": null,
@@ -1521,55 +1521,55 @@
             },
             {
               "roster_id": 4,
-              "matchup_id": 1,
+              "matchup_id": 4,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 5,
-              "matchup_id": 5,
+              "matchup_id": 4,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 6,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 7,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 8,
-              "matchup_id": 4,
+              "matchup_id": 5,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 9,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 10,
-              "matchup_id": 6,
+              "matchup_id": 2,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 11,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": 3,
+              "matchup_id": 1,
               "points": 0,
               "custom_points": null
             }
@@ -1577,73 +1577,73 @@
           "16": [
             {
               "roster_id": 1,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 2,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 3,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 4,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 5,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 6,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 7,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 8,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 9,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 10,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 11,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             }
@@ -1651,73 +1651,73 @@
           "17": [
             {
               "roster_id": 1,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 2,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 3,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 4,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 5,
-              "matchup_id": 3,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 6,
-              "matchup_id": 6,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 7,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 8,
-              "matchup_id": 2,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 9,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 10,
-              "matchup_id": 4,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 11,
-              "matchup_id": 1,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": 5,
+              "matchup_id": null,
               "points": 0,
               "custom_points": null
             }
