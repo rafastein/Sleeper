@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:54:25.798Z",
+  "generatedAt": "2026-12-22T16:42:52.016Z",
   "source": "Sleeper API",
   "year": 2026,
   "seriesKey": "serieA",
@@ -487,8 +487,8 @@
           }
         },
         {
-          "p": 5,
           "m": 5,
+          "p": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -502,8 +502,8 @@
           }
         },
         {
-          "p": 1,
           "m": 6,
+          "p": 1,
           "r": 3,
           "l": null,
           "w": null,
@@ -517,8 +517,8 @@
           }
         },
         {
-          "p": 3,
           "m": 7,
+          "p": 3,
           "r": 3,
           "l": null,
           "w": null,
@@ -572,8 +572,8 @@
           }
         },
         {
-          "p": 5,
           "m": 5,
+          "p": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -587,8 +587,8 @@
           }
         },
         {
-          "p": 1,
           "m": 6,
+          "p": 1,
           "r": 3,
           "l": null,
           "w": null,
@@ -602,8 +602,8 @@
           }
         },
         {
-          "p": 3,
           "m": 7,
+          "p": 3,
           "r": 3,
           "l": null,
           "w": null,
@@ -635,13 +635,13 @@
             {
               "roster_id": 2,
               "matchup_id": 4,
-              "points": 71.74,
+              "points": 80.84,
               "custom_points": null
             },
             {
               "roster_id": 3,
               "matchup_id": null,
-              "points": 86.48,
+              "points": 95.18,
               "custom_points": null
             },
             {
@@ -659,7 +659,7 @@
             {
               "roster_id": 6,
               "matchup_id": null,
-              "points": 121.34,
+              "points": 127.34,
               "custom_points": null
             },
             {
@@ -671,7 +671,7 @@
             {
               "roster_id": 8,
               "matchup_id": 5,
-              "points": 67.4,
+              "points": 75.86,
               "custom_points": null
             },
             {
@@ -689,7 +689,7 @@
             {
               "roster_id": 11,
               "matchup_id": null,
-              "points": 78.28,
+              "points": 102.58,
               "custom_points": null
             },
             {
@@ -1422,8 +1422,8 @@
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1437,8 +1437,8 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
@@ -1452,8 +1452,8 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
@@ -1507,8 +1507,8 @@
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1522,8 +1522,8 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
@@ -1537,8 +1537,8 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
@@ -1576,7 +1576,7 @@
             {
               "roster_id": 3,
               "matchup_id": null,
-              "points": 94.1,
+              "points": 100.1,
               "custom_points": null
             },
             {
@@ -1606,13 +1606,13 @@
             {
               "roster_id": 8,
               "matchup_id": null,
-              "points": 107.88,
+              "points": 115.88,
               "custom_points": null
             },
             {
               "roster_id": 9,
               "matchup_id": null,
-              "points": 70.7,
+              "points": 110.16,
               "custom_points": null
             },
             {
