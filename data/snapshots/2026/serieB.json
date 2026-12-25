@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:27:40.900Z",
+  "generatedAt": "2026-12-25T16:32:44.753Z",
   "source": "Sleeper API",
   "year": 2026,
   "seriesKey": "serieB",
@@ -675,7 +675,7 @@
             {
               "roster_id": 1,
               "matchup_id": 5,
-              "points": 0,
+              "points": 5.4,
               "custom_points": null
             },
             {
@@ -687,19 +687,19 @@
             {
               "roster_id": 3,
               "matchup_id": 1,
-              "points": 0,
+              "points": 10,
               "custom_points": null
             },
             {
               "roster_id": 4,
               "matchup_id": 4,
-              "points": 0,
+              "points": 18.06,
               "custom_points": null
             },
             {
               "roster_id": 5,
               "matchup_id": 5,
-              "points": 0,
+              "points": 15.6,
               "custom_points": null
             },
             {
@@ -711,7 +711,7 @@
             {
               "roster_id": 7,
               "matchup_id": 4,
-              "points": 0,
+              "points": 5.9,
               "custom_points": null
             },
             {
@@ -729,7 +729,7 @@
             {
               "roster_id": 10,
               "matchup_id": 3,
-              "points": 0,
+              "points": 2.8,
               "custom_points": null
             },
             {
@@ -741,7 +741,7 @@
             {
               "roster_id": 12,
               "matchup_id": 6,
-              "points": 0,
+              "points": 8.9,
               "custom_points": null
             }
           ],
@@ -1362,8 +1362,8 @@
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1377,8 +1377,8 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
@@ -1392,8 +1392,8 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
@@ -1447,8 +1447,8 @@
           }
         },
         {
-          "p": 5,
           "m": 5,
+          "p": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1462,8 +1462,8 @@
           }
         },
         {
-          "p": 1,
           "m": 6,
+          "p": 1,
           "r": 3,
           "l": null,
           "w": null,
@@ -1477,8 +1477,8 @@
           }
         },
         {
-          "p": 3,
           "m": 7,
+          "p": 3,
           "r": 3,
           "l": null,
           "w": null,
@@ -1608,7 +1608,7 @@
             {
               "roster_id": 6,
               "matchup_id": 5,
-              "points": 0,
+              "points": 16.86,
               "custom_points": null
             },
             {
@@ -1638,7 +1638,7 @@
             {
               "roster_id": 11,
               "matchup_id": 2,
-              "points": 0,
+              "points": 14,
               "custom_points": null
             },
             {
