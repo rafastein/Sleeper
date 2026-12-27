@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T15:40:28.984Z",
+  "generatedAt": "2026-12-27T16:07:43.746Z",
   "source": "Sleeper API",
   "year": 2026,
   "seriesKey": "serieB",
@@ -675,31 +675,31 @@
             {
               "roster_id": 1,
               "matchup_id": 5,
-              "points": 15.7,
+              "points": 28.7,
               "custom_points": null
             },
             {
               "roster_id": 2,
               "matchup_id": 6,
-              "points": 33.24,
+              "points": 45.24,
               "custom_points": null
             },
             {
               "roster_id": 3,
               "matchup_id": 1,
-              "points": 30.16,
+              "points": 44.5,
               "custom_points": null
             },
             {
               "roster_id": 4,
               "matchup_id": 4,
-              "points": 31.26,
+              "points": 42.96,
               "custom_points": null
             },
             {
               "roster_id": 5,
               "matchup_id": 5,
-              "points": 28.5,
+              "points": 46.3,
               "custom_points": null
             },
             {
@@ -711,19 +711,19 @@
             {
               "roster_id": 7,
               "matchup_id": 4,
-              "points": 27.5,
+              "points": 26.5,
               "custom_points": null
             },
             {
               "roster_id": 8,
               "matchup_id": 1,
-              "points": 0,
+              "points": 21.48,
               "custom_points": null
             },
             {
               "roster_id": 9,
               "matchup_id": 3,
-              "points": 6.4,
+              "points": 22.1,
               "custom_points": null
             },
             {
@@ -735,7 +735,7 @@
             {
               "roster_id": 11,
               "matchup_id": 2,
-              "points": 62.34,
+              "points": 83.24,
               "custom_points": null
             },
             {
@@ -1362,8 +1362,8 @@
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
           "l": null,
           "w": null,
@@ -1377,8 +1377,8 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
@@ -1392,8 +1392,8 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
@@ -1584,7 +1584,7 @@
             {
               "roster_id": 2,
               "matchup_id": 2,
-              "points": 3.7,
+              "points": 21.5,
               "custom_points": null
             },
             {
@@ -1596,49 +1596,49 @@
             {
               "roster_id": 4,
               "matchup_id": 6,
-              "points": 20.5,
+              "points": 53.98,
               "custom_points": null
             },
             {
               "roster_id": 5,
               "matchup_id": 4,
-              "points": 11.5,
+              "points": 26.4,
               "custom_points": null
             },
             {
               "roster_id": 6,
               "matchup_id": 5,
-              "points": 36.52,
+              "points": 49.52,
               "custom_points": null
             },
             {
               "roster_id": 7,
               "matchup_id": 1,
-              "points": 67.9,
+              "points": 74.9,
               "custom_points": null
             },
             {
               "roster_id": 8,
               "matchup_id": 5,
-              "points": 18.64,
+              "points": 48.74,
               "custom_points": null
             },
             {
               "roster_id": 9,
               "matchup_id": 4,
-              "points": 0,
+              "points": 16,
               "custom_points": null
             },
             {
               "roster_id": 10,
               "matchup_id": 3,
-              "points": 20.5,
+              "points": 32,
               "custom_points": null
             },
             {
               "roster_id": 11,
               "matchup_id": 2,
-              "points": 36.7,
+              "points": 43.5,
               "custom_points": null
             },
             {
