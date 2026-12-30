@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T17:13:22.063Z",
+  "generatedAt": "2026-12-30T20:17:21.112Z",
   "source": "Sleeper API",
   "year": 2026,
   "seriesKey": "keeper",
@@ -503,8 +503,8 @@
         {
           "m": 3,
           "r": 2,
-          "l": null,
-          "w": null,
+          "l": 8,
+          "w": 3,
           "t1": 8,
           "t2": 3,
           "t2_from": {
@@ -514,8 +514,8 @@
         {
           "m": 4,
           "r": 2,
-          "l": null,
-          "w": null,
+          "l": 12,
+          "w": 1,
           "t1": 12,
           "t2": 1,
           "t2_from": {
@@ -523,11 +523,11 @@
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
-          "l": null,
-          "w": null,
+          "l": 10,
+          "w": 5,
           "t1": 5,
           "t2": 10,
           "t2_from": {
@@ -538,13 +538,13 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
-          "t1": null,
-          "t2": null,
+          "t1": 3,
+          "t2": 1,
           "t2_from": {
             "w": 4
           },
@@ -553,13 +553,13 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
-          "t1": null,
-          "t2": null,
+          "t1": 8,
+          "t2": 12,
           "t2_from": {
             "l": 4
           },
@@ -588,8 +588,8 @@
         {
           "m": 3,
           "r": 2,
-          "l": null,
-          "w": null,
+          "l": 11,
+          "w": 6,
           "t1": 6,
           "t2": 11,
           "t2_from": {
@@ -599,8 +599,8 @@
         {
           "m": 4,
           "r": 2,
-          "l": null,
-          "w": null,
+          "l": 9,
+          "w": 2,
           "t1": 9,
           "t2": 2,
           "t2_from": {
@@ -608,11 +608,11 @@
           }
         },
         {
-          "m": 5,
           "p": 5,
+          "m": 5,
           "r": 2,
-          "l": null,
-          "w": null,
+          "l": 4,
+          "w": 7,
           "t1": 4,
           "t2": 7,
           "t2_from": {
@@ -623,13 +623,13 @@
           }
         },
         {
-          "m": 6,
           "p": 1,
+          "m": 6,
           "r": 3,
           "l": null,
           "w": null,
-          "t1": null,
-          "t2": null,
+          "t1": 6,
+          "t2": 2,
           "t2_from": {
             "w": 4
           },
@@ -638,13 +638,13 @@
           }
         },
         {
-          "m": 7,
           "p": 3,
+          "m": 7,
           "r": 3,
           "l": null,
           "w": null,
-          "t1": null,
-          "t2": null,
+          "t1": 11,
+          "t2": 9,
           "t2_from": {
             "l": 4
           },
@@ -812,19 +812,19 @@
           "17": [
             {
               "roster_id": 1,
-              "matchup_id": null,
+              "matchup_id": 1,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 2,
-              "matchup_id": null,
+              "matchup_id": 4,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 3,
-              "matchup_id": null,
+              "matchup_id": 1,
               "points": 0,
               "custom_points": null
             },
@@ -842,7 +842,7 @@
             },
             {
               "roster_id": 6,
-              "matchup_id": null,
+              "matchup_id": 4,
               "points": 0,
               "custom_points": null
             },
@@ -854,13 +854,13 @@
             },
             {
               "roster_id": 8,
-              "matchup_id": null,
+              "matchup_id": 2,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 9,
-              "matchup_id": null,
+              "matchup_id": 5,
               "points": 0,
               "custom_points": null
             },
@@ -872,13 +872,13 @@
             },
             {
               "roster_id": 11,
-              "matchup_id": null,
+              "matchup_id": 5,
               "points": 0,
               "custom_points": null
             },
             {
               "roster_id": 12,
-              "matchup_id": null,
+              "matchup_id": 2,
               "points": 0,
               "custom_points": null
             }
@@ -914,13 +914,13 @@
           "rank": 5,
           "rosterId": 5,
           "points": 8,
-          "source": "regular-season-fallback"
+          "source": "playoff-bracket"
         },
         {
           "rank": 6,
           "rosterId": 10,
           "points": 7,
-          "source": "regular-season-fallback"
+          "source": "playoff-bracket"
         },
         {
           "rank": 7,
@@ -936,27 +936,27 @@
         },
         {
           "rank": 9,
-          "rosterId": 7,
+          "rosterId": 11,
           "points": 4,
           "source": "regular-season-fallback"
         },
         {
           "rank": 10,
-          "rosterId": 4,
+          "rosterId": 2,
           "points": 3,
           "source": "regular-season-fallback"
         },
         {
           "rank": 11,
-          "rosterId": 11,
+          "rosterId": 7,
           "points": 2,
-          "source": "regular-season-fallback"
+          "source": "playoff-bracket"
         },
         {
           "rank": 12,
-          "rosterId": 2,
+          "rosterId": 4,
           "points": 1,
-          "source": "regular-season-fallback"
+          "source": "playoff-bracket"
         }
       ],
       "usedFallback": true,
